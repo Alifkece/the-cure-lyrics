@@ -49,7 +49,7 @@ Pengalamannya dibuka dengan **Liquid Glass music player** (cover, waveform, prog
 | | |
 |---|---|
 | **Song** | The Cure — Olivia Rodrigo |
-| **Entry point** | `songs/the-cure/index.html` |
+| **Entry point** | `index.html` |
 | **Stack** | HTML5 · CSS3 · Vanilla JavaScript |
 | **Build / install step** | Tidak ada (`package.json` tidak ada) |
 | **Lyrics source** | `lyrics.lrc` lokal (opsional) → fallback ke LRCLIB |
@@ -64,7 +64,7 @@ Daftar di bawah hanya berisi teknologi yang benar-benar dipakai di source code.
 
 | | Technology | Peran di proyek ini |
 |:-:|---|---|
-| <img src="assets/readme/icon-html.svg" width="34" height="34" alt="HTML5"> | **HTML5** | `songs/the-cure/index.html` memuat font, stylesheet, konfigurasi `window.SONG`, dan dua script engine. Markup editor dan player sendiri disuntikkan oleh JavaScript saat halaman dibuka. |
+| <img src="assets/readme/icon-html.svg" width="34" height="34" alt="HTML5"> | **HTML5** | `index.html` memuat font, stylesheet, konfigurasi `window.SONG`, dan dua script engine. Markup editor dan player sendiri disuntikkan oleh JavaScript saat halaman dibuka. |
 | <img src="assets/readme/icon-css.svg" width="34" height="34" alt="CSS3"> | **CSS3** | Efek *liquid glass* (`backdrop-filter`), custom properties, `@keyframes` untuk CRT power on/off, glitch, grain, dan animasi player. `player-intro.css` punya media query untuk layar kecil, dan kedua stylesheet menghormati `prefers-reduced-motion`. |
 | <img src="assets/readme/icon-js.svg" width="34" height="34" alt="JavaScript"> | **Vanilla JavaScript** | Logika player, parsing LRC, konversi lirik ke kode, simulasi mengetik (termasuk typo + backspace), kamera/shake, heartbeat, dan ending sequence. |
 | <img src="assets/readme/icon-font.svg" width="34" height="34" alt="Font"> | **Google Fonts** | **JetBrains Mono** (400, 600, 800, italic 400) untuk seluruh tampilan bergaya editor. Ada fallback ke Consolas / Courier New. |
@@ -105,7 +105,7 @@ Ada dua alur yang berjalan paralel setelah halaman dibuka: **player intro** (men
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#0b1e36','primaryTextColor':'#f4fbff','primaryBorderColor':'#56c8ff','lineColor':'#56c8ff','secondaryColor':'#06101f','tertiaryColor':'#02050c','fontFamily':'monospace'}}}%%
 flowchart TD
-    A["Browser opens<br/>songs/the-cure/index.html"] --> B["Load CSS + engine scripts"]
+    A["Browser opens<br/>index.html"] --> B["Load CSS + engine scripts"]
     B --> C["window.SONG<br/>song configuration"]
     C --> D["player-intro.js<br/>builds the glass player"]
     C --> E["lyric-code.js<br/>builds the editor scene"]
@@ -123,7 +123,7 @@ flowchart TD
 
 **Alur singkat:**
 
-1. Browser membuka `songs/the-cure/index.html`.
+1. Browser membuka `index.html`.
 2. Halaman memuat `lyric-code.css`, `player-intro.css`, lalu `lyric-code.js` dan `player-intro.js`.
 3. `window.SONG` menyediakan seluruh konfigurasi lagu.
 4. `lyric-code.js` membangun scene editor dan langsung mulai mengambil lirik — tanpa menunggu tombol play.
@@ -146,7 +146,7 @@ flowchart TD
 
 Ini adalah proyek **static frontend**. Tidak ada `package.json` maupun konfigurasi build, jadi **tidak perlu** `npm install` dan tidak ada perintah `npm run dev`. Live Server adalah alur kerja lokal yang direkomendasikan.
 
-**Entry point:** `songs/the-cure/index.html`
+**Entry point:** `index.html`
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
@@ -160,9 +160,9 @@ Ini adalah proyek **static frontend**. Tidak ada `package.json` maupun konfigura
 1. Buka halaman repository GitHub proyek ini.
 2. Klik tombol **Code**, lalu pilih **Download ZIP**.
 3. Extract file ZIP yang sudah diunduh.
-4. Buka **folder root hasil extract** di Visual Studio Code (jangan hanya folder `songs/the-cure`, karena path asset memakai `../../`).
+4. Buka **folder root hasil extract** di Visual Studio Code (folder yang berisi `index.html`, karena path asset bersifat relatif terhadap file tersebut).
 5. Install ekstensi **Live Server** jika belum ada.
-6. Buka `songs/the-cure/index.html`.
+6. Buka `index.html` di root proyek.
 7. Klik kanan pada file, lalu pilih **Open with Live Server**.
 8. Tekan tombol play di browser dan nikmati pengalamannya.
 
@@ -227,9 +227,7 @@ the-cure-lyrics-main/
 │   └── player-intro.js
 ├── music/
 │   └── the-cure.mp3
-├── songs/
-│   └── the-cure/
-│       └── index.html
+├── index.html
 └── README.md
 ```
 
@@ -241,7 +239,7 @@ the-cure-lyrics-main/
 | `engine/player-intro.js` | Player intro: pemutaran audio, countdown 6 detik, waveform, dan transisi ke scene utama. |
 | `engine/player-intro.css` | Styling dan animasi Liquid Glass player. |
 | `music/` | File audio lokal (`the-cure.mp3`). |
-| `songs/the-cure/index.html` | Entry point sekaligus tempat konfigurasi `window.SONG`. |
+| `index.html` | Entry point sekaligus tempat konfigurasi `window.SONG`. |
 | `README.md` | Dokumentasi proyek. |
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
@@ -249,14 +247,14 @@ the-cure-lyrics-main/
 <a name="song-configuration"></a>
 <img src="assets/readme/h-song-configuration.svg" width="100%" alt="Song Configuration">
 
-Seluruh konfigurasi ada di `window.SONG` pada `songs/the-cure/index.html`. Ringkasan nilai yang dipakai saat ini:
+Seluruh konfigurasi ada di `window.SONG` pada `index.html`. Ringkasan nilai yang dipakai saat ini:
 
 ```js
 window.SONG = {
   title: "The Cure", artist: "Olivia Rodrigo",
   lrclib: { artist: "Olivia Rodrigo", track: "The Cure" },
-  cover: "../../assets/covers/the-cure-cover.jpg",
-  audio: "../../music/the-cure.mp3",
+  cover: "assets/covers/the-cure-cover.jpg",
+  audio: "music/the-cure.mp3",
   start: 200.5,                       // mulai di 3:20.5
   shake: 1.0, typos: true,
   colors: { accent: "#ff6450", cursor: "#ff4a35", keys: "110,90,255", glow: "255,80,60" },
@@ -317,7 +315,7 @@ Setiap item `script` mendukung: `at`, `type` (diketik, dengan `cps`) atau `print
 Properti tambahan yang juga didukung engine: `offset` (geser seluruh waktu lirik dalam detik, default `0`).
 
 > [!IMPORTANT]
-> Path asset di `cover` dan `audio` bersifat **relatif terhadap `songs/the-cure/index.html`**. Selama struktur folder tidak berubah, nilainya (`../../assets/...`, `../../music/...`) harus tetap konsisten.
+> Path asset di `cover` dan `audio` bersifat **relatif terhadap `index.html`**. Selama struktur folder tidak berubah, nilainya (`assets/...`, `music/...`) harus tetap konsisten.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
@@ -328,7 +326,7 @@ Lirik dibaca saat runtime dengan urutan prioritas berikut:
 
 | Prioritas | Sumber | Keterangan |
 |:-:|---|---|
-| **1** | `lyrics.lrc` lokal | Diletakkan **di samping** `songs/the-cure/index.html`. |
+| **1** | `lyrics.lrc` lokal | Diletakkan **di samping** `index.html`. |
 | **2** | LRCLIB | Dipakai jika file lokal tidak ada. Engine memanggil endpoint `get` dengan `artist` + `track` dari `lrclib`, lalu `search` dengan pencocokan judul sebagai cadangan. |
 
 > [!NOTE]
@@ -347,7 +345,7 @@ Jika pengambilan lirik gagal (misalnya tidak ada koneksi internet atau LRCLIB ti
 <a name="customization-guide"></a>
 <img src="assets/readme/h-customization-guide.svg" width="100%" alt="Customization Guide">
 
-Semua perubahan di bawah dilakukan pada `window.SONG` di `songs/the-cure/index.html`.
+Semua perubahan di bawah dilakukan pada `window.SONG` di `index.html`.
 
 **Judul, artis, dan sumber lirik**
 
@@ -361,8 +359,8 @@ Ubah `lrclib` bersamaan dengan `title`/`artist` agar lirik yang diambil sesuai.
 **Cover dan audio**
 
 ```js
-cover: "../../assets/covers/the-cure-cover.jpg",
-audio: "../../music/the-cure.mp3",
+cover: "assets/covers/the-cure-cover.jpg",
+audio: "music/the-cure.mp3",
 ```
 
 **Posisi mulai** — nilai dalam detik. Jika memakai `lyrics.lrc` lokal yang hanya berisi satu bagian lagu, samakan `start` dengan bagian tersebut.
@@ -391,7 +389,7 @@ typos: true,    // false = tanpa typo
 
 **Ending** — ubah `mood`, `heartStops`, `fadeAt`, `powerOffAt`, atau isi `script` pada `ending`.
 
-**Menambah lagu lain** — engine dirancang agar setiap lagu punya `index.html` sendiri yang mengatur `window.SONG` lalu memuat engine. Salin `songs/the-cure/` ke folder baru, sesuaikan konfigurasi dan path asset, lalu buka `index.html` yang baru lewat Live Server.
+**Menambah lagu lain** — engine dirancang agar setiap lagu punya `index.html` sendiri yang mengatur `window.SONG` lalu memuat engine. Salin `index.html` ke folder baru (misalnya `songs/nama-lagu/index.html`), sesuaikan konfigurasi lagu, dan tambahkan awalan `../../` pada path asset (`engine/`, `assets/`, `music/`) karena posisinya jadi lebih dalam. Lalu buka file barunya lewat Live Server.
 
 <p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
