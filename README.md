@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/covers/the-cure-cover.jpg" width="320" alt="Cover art of The Cure by Olivia Rodrigo">
+<img src="assets/covers/the-cure-cover.jpg" width="340" alt="Cover art of The Cure by Olivia Rodrigo">
 
-<br>
+<br><br>
 
-<h1 align="center">THE CURE</h1>
-
-<h3 align="center">A Cinematic Lyrics Experience</h3>
+<img src="assets/readme/hero.svg" width="760" alt="THE CURE — A Cinematic Lyrics Experience">
 
 <p align="center">
 An immersive music experience that transforms synchronized lyrics<br>
@@ -18,30 +16,31 @@ into a cinematic, code-inspired visual journey.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/HTML5-Page-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAzbDEuNiAxN0wxMiAyMmw2LjQtMkwyMCAzeiIvPjxwYXRoIGQ9Ik04IDhoOGwtLjUgNS0zLjUgMS41TDguNSAxMyIvPjwvc3ZnPg%3D%3D&labelColor=02050c" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-Liquid%20Glass-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPGNpcmNsZSBjeD0iOC41IiBjeT0iMTAiIHI9IjEiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjcuNSIgcj0iMSIvPjxjaXJjbGUgY3g9IjE1LjUiIGN5PSIxMCIgcj0iMSIvPjxwYXRoIGQ9Ik0xMiAyMWMtMiAwLTItMyAwLTNoMmEzIDMgMCAwIDAgMy0zIi8%2BPC9zdmc%2B&labelColor=02050c" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-Vanilla-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIzIi8%2BPHBhdGggZD0iTTkgOXY2YTIgMiAwIDAgMS0yIDJNMTUgOS41YzAtLjggMy0xIDMgMXMtMyAxLjItMyAzLjJjMCAxLjUgMyAxLjUgMyAuMyIvPjwvc3ZnPg%3D%3D&labelColor=02050c" alt="Vanilla JavaScript">
+<img src="assets/readme/badge-html.svg" height="36" alt="HTML5">
+<img src="assets/readme/badge-css.svg" height="36" alt="CSS3 Liquid Glass">
+<img src="assets/readme/badge-js.svg" height="36" alt="Vanilla JavaScript">
 <br>
-<img src="https://img.shields.io/badge/Web%20Audio-API-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAxMHY0TTggNnYxMk0xMiAzdjE4TTE2IDh2OE0yMCAxMXYyIi8%2BPC9zdmc%2B&labelColor=02050c" alt="Web Audio API">
-<img src="https://img.shields.io/badge/Canvas-2D-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPGNpcmNsZSBjeD0iOSIgY3k9IjEwIiByPSIxLjUiLz48cGF0aCBkPSJNMyAxN2w1LTQgNCAzIDMtMiA2IDQiLz48L3N2Zz4%3D&labelColor=02050c" alt="Canvas 2D">
-<img src="https://img.shields.io/badge/Build%20step-None-0b1e36?style=for-the-badge&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmw1IDVMMjAgNyIvPjwvc3ZnPg%3D%3D&labelColor=02050c" alt="No build step">
+<img src="assets/readme/badge-audio.svg" height="36" alt="Web Audio API">
+<img src="assets/readme/badge-canvas.svg" height="36" alt="Canvas 2D">
+<img src="assets/readme/badge-static.svg" height="36" alt="No build step">
 </p>
 
 <p align="center">
-<a href="#project-overview">Overview</a> ·
-<a href="#tech-stack">Tech Stack</a> ·
-<a href="#key-features">Features</a> ·
-<a href="#how-it-works">How It Works</a> ·
-<a href="#installation">Installation</a> ·
-<a href="#song-configuration">Configuration</a> ·
-<a href="#customization-guide">Customization</a>
+<a href="#overview"><img src="assets/readme/nav-overview.svg" height="32" alt="Overview"></a>
+<a href="#tech-stack"><img src="assets/readme/nav-tech-stack.svg" height="32" alt="Tech Stack"></a>
+<a href="#key-features"><img src="assets/readme/nav-key-features.svg" height="32" alt="Features"></a>
+<a href="#how-it-works"><img src="assets/readme/nav-how-it-works.svg" height="32" alt="How It Works"></a>
+<a href="#installation"><img src="assets/readme/nav-installation.svg" height="32" alt="Installation"></a>
+<a href="#song-configuration"><img src="assets/readme/nav-song-configuration.svg" height="32" alt="Configuration"></a>
+<a href="#customization-guide"><img src="assets/readme/nav-customization-guide.svg" height="32" alt="Customization"></a>
 </p>
 
 </div>
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Project Overview
+<a name="overview"></a>
+<img src="assets/readme/h-overview.svg" width="100%" alt="Project Overview">
 
 **The Cure — Lyrics Experience** adalah halaman web statis yang memutar lagu *The Cure* (Olivia Rodrigo) sambil mengubah lirik yang tersinkronisasi menjadi baris-baris kode yang diketik secara live di sebuah code editor virtual. Semuanya dibangun dengan **HTML, CSS, dan Vanilla JavaScript** — tanpa framework, tanpa bundler, tanpa dependency yang perlu di-install.
 
@@ -56,47 +55,50 @@ Pengalamannya dibuka dengan **Liquid Glass music player** (cover, waveform, prog
 | **Lyrics source** | `lyrics.lrc` lokal (opsional) → fallback ke LRCLIB |
 | **Local server** | VS Code Live Server (direkomendasikan) |
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Tech Stack
+<a name="tech-stack"></a>
+<img src="assets/readme/h-tech-stack.svg" width="100%" alt="Tech Stack">
 
 Daftar di bawah hanya berisi teknologi yang benar-benar dipakai di source code.
 
 | | Technology | Peran di proyek ini |
 |:-:|---|---|
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAzbDEuNiAxN0wxMiAyMmw2LjQtMkwyMCAzeiIvPjxwYXRoIGQ9Ik04IDhoOGwtLjUgNS0zLjUgMS41TDguNSAxMyIvPjwvc3ZnPg%3D%3D" height="20" alt="html"> | **HTML5** | `songs/the-cure/index.html` memuat font, stylesheet, konfigurasi `window.SONG`, dan dua script engine. Markup editor dan player sendiri disuntikkan oleh JavaScript saat halaman dibuka. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPGNpcmNsZSBjeD0iOC41IiBjeT0iMTAiIHI9IjEiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjcuNSIgcj0iMSIvPjxjaXJjbGUgY3g9IjE1LjUiIGN5PSIxMCIgcj0iMSIvPjxwYXRoIGQ9Ik0xMiAyMWMtMiAwLTItMyAwLTNoMmEzIDMgMCAwIDAgMy0zIi8%2BPC9zdmc%2B" height="20" alt="css"> | **CSS3** | Efek *liquid glass* (`backdrop-filter`), custom properties, `@keyframes` untuk CRT power on/off, glitch, grain, dan animasi player. `player-intro.css` punya media query untuk layar kecil, dan kedua stylesheet menghormati `prefers-reduced-motion`. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIzIi8%2BPHBhdGggZD0iTTkgOXY2YTIgMiAwIDAgMS0yIDJNMTUgOS41YzAtLjggMy0xIDMgMXMtMyAxLjItMyAzLjJjMCAxLjUgMyAxLjUgMyAuMyIvPjwvc3ZnPg%3D%3D" height="20" alt="js"> | **Vanilla JavaScript** | Logika player, parsing LRC, konversi lirik ke kode, simulasi mengetik (termasuk typo + backspace), kamera/shake, heartbeat, dan ending sequence. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyAxOUw4IDZsNSAxM001IDE0LjVoNk0xOSAxMnY3TTE5IDE1YTIuNSAyLjUgMCAxIDAgMCAuMSIvPjwvc3ZnPg%3D%3D" height="20" alt="font"> | **Google Fonts** | **JetBrains Mono** (400, 600, 800, italic 400) untuk seluruh tampilan bergaya editor. Ada fallback ke Consolas / Courier New. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSAxOFY2bDEwLTJ2MTIiLz48Y2lyY2xlIGN4PSI3IiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIxNyIgY3k9IjE2IiByPSIyIi8%2BPC9zdmc%2B" height="20" alt="audio"> | **HTML5 Audio** | `new Audio(...)` memutar `music/the-cure.mp3` dari posisi `start`, lengkap dengan play/pause. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAxMHY0TTggNnYxMk0xMiAzdjE4TTE2IDh2OE0yMCAxMXYyIi8%2BPC9zdmc%2B" height="20" alt="wave"> | **Web Audio API** | `AnalyserNode` menggerakkan 28 bar waveform di player intro, dan mendeteksi bass untuk beat hit pada audio yang di-drop ke halaman. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPGNpcmNsZSBjeD0iOSIgY3k9IjEwIiByPSIxLjUiLz48cGF0aCBkPSJNMyAxN2w1LTQgNCAzIDMtMiA2IDQiLz48L3N2Zz4%3D" height="20" alt="canvas"> | **Canvas 2D** | Elemen `#dust`: partikel debu halus di depan "lensa". Engine juga mendukung partikel hati melayang (lihat catatan di bagian Song Configuration). |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMThNMTIgM2MzIDMgMyAxNSAwIDE4TTEyIDNjLTMgMy0zIDE1IDAgMTgiLz48L3N2Zz4%3D" height="20" alt="globe"> | **LRCLIB API** | Sumber lirik tersinkronisasi (`syncedLyrics`) saat `lyrics.lrc` lokal tidak tersedia. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA4aDE0bC0zLTNNMjAgMTZINmwzIDMiLz48L3N2Zz4%3D" height="20" alt="fetch"> | **Fetch API** | Membaca `lyrics.lrc` dan memanggil endpoint LRCLIB. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA5VjRoNU0yMCA5VjRoLTVNNCAxNXY1aDVNMjAgMTV2NWgtNSIvPjwvc3ZnPg%3D%3D" height="20" alt="fullscreen"> | **Fullscreen API** | Player meminta fullscreen saat tombol play ditekan; tombol `F` men-toggle fullscreen. |
+| <img src="assets/readme/icon-html.svg" width="34" height="34" alt="HTML5"> | **HTML5** | `songs/the-cure/index.html` memuat font, stylesheet, konfigurasi `window.SONG`, dan dua script engine. Markup editor dan player sendiri disuntikkan oleh JavaScript saat halaman dibuka. |
+| <img src="assets/readme/icon-css.svg" width="34" height="34" alt="CSS3"> | **CSS3** | Efek *liquid glass* (`backdrop-filter`), custom properties, `@keyframes` untuk CRT power on/off, glitch, grain, dan animasi player. `player-intro.css` punya media query untuk layar kecil, dan kedua stylesheet menghormati `prefers-reduced-motion`. |
+| <img src="assets/readme/icon-js.svg" width="34" height="34" alt="JavaScript"> | **Vanilla JavaScript** | Logika player, parsing LRC, konversi lirik ke kode, simulasi mengetik (termasuk typo + backspace), kamera/shake, heartbeat, dan ending sequence. |
+| <img src="assets/readme/icon-font.svg" width="34" height="34" alt="Font"> | **Google Fonts** | **JetBrains Mono** (400, 600, 800, italic 400) untuk seluruh tampilan bergaya editor. Ada fallback ke Consolas / Courier New. |
+| <img src="assets/readme/icon-audio.svg" width="34" height="34" alt="Audio"> | **HTML5 Audio** | `new Audio(...)` memutar `music/the-cure.mp3` dari posisi `start`, lengkap dengan play/pause. |
+| <img src="assets/readme/icon-wave.svg" width="34" height="34" alt="Waveform"> | **Web Audio API** | `AnalyserNode` menggerakkan 28 bar waveform di player intro, dan mendeteksi bass untuk beat hit pada audio yang di-drop ke halaman. |
+| <img src="assets/readme/icon-canvas.svg" width="34" height="34" alt="Canvas"> | **Canvas 2D** | Elemen `#dust`: partikel debu halus di depan "lensa". Engine juga mendukung partikel hati melayang (lihat catatan di bagian Song Configuration). |
+| <img src="assets/readme/icon-globe.svg" width="34" height="34" alt="Web API"> | **LRCLIB API** | Sumber lirik tersinkronisasi (`syncedLyrics`) saat `lyrics.lrc` lokal tidak tersedia. |
+| <img src="assets/readme/icon-fetch.svg" width="34" height="34" alt="Fetch"> | **Fetch API** | Membaca `lyrics.lrc` dan memanggil endpoint LRCLIB. |
+| <img src="assets/readme/icon-fullscreen.svg" width="34" height="34" alt="Fullscreen"> | **Fullscreen API** | Player meminta fullscreen saat tombol play ditekan; tombol `F` men-toggle fullscreen. |
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Key Features
+<a name="key-features"></a>
+<img src="assets/readme/h-key-features.svg" width="100%" alt="Key Features">
 
 | | Feature | Deskripsi |
 |:-:|---|---|
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI1IiB3aWR0aD0iMTgiIGhlaWdodD0iMTQiIHJ4PSI1Ii8%2BPHBhdGggZD0iTTcgMTBjMi0xLjIgNC0xLjIgNi0uNSIvPjwvc3ZnPg%3D%3D" height="20" alt="glass"> | **Cinematic Liquid Glass Player Intro** | Kartu kaca dengan cover, badge status (`READY` / `PLAYING` / `PAUSED`), dan countdown intro 6 detik pemutaran aktif sebelum scene utama terbuka. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPHBhdGggZD0iTTEwIDguNWw2IDMuNS02IDMuNXoiLz48L3N2Zz4%3D" height="20" alt="play"> | **Interactive Audio Playback** | Play/pause lewat tombol atau `Space`. Countdown hanya berjalan saat audio benar-benar diputar, jadi pause tidak "memakan" intro. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAxMHY0TTggNnYxMk0xMiAzdjE4TTE2IDh2OE0yMCAxMXYyIi8%2BPC9zdmc%2B" height="20" alt="wave"> | **Dynamic Audio-Reactive Waveform** | 28 bar di player bergerak mengikuti frekuensi audio asli lewat Web Audio API. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOCA4bC00IDQgNCA0TTE2IDhsNCA0LTQgNE0xMy41IDVsLTMgMTQiLz48L3N2Zz4%3D" height="20" alt="code"> | **Lyrics-to-Code Visualization** | Setiap baris lirik diubah menjadi sintaks bergaya JavaScript (method call, object, `if`, `const ... await`), lengkap dengan syntax color, nomor baris, minimap, tab file, dan status bar. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMGwxLTRMMTYgNWwzIDNMOCAxOXoiLz48cGF0aCBkPSJNMTQgN2wzIDMiLz48L3N2Zz4%3D" height="20" alt="pen"> | **Realistic Typing Simulation** | Ritme ketikan tidak rata, ada jeda, dan sesekali typo yang dihapus dengan backspace (bisa dimatikan lewat `typos: false`). Popup autocomplete memakai kata-kata `decoys`. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyIiB5PSI2IiB3aWR0aD0iMjAiIGhlaWdodD0iMTIiIHJ4PSIyIi8%2BPHBhdGggZD0iTTYgMTBoLjAxTTEwIDEwaC4wMU0xNCAxMGguMDFNMTggMTBoLjAxTTcgMTRoMTAiLz48L3N2Zz4%3D" height="20" alt="keyboard"> | **Animated Keyboard Interaction** | Keyboard virtual di bawah editor menyala sesuai tombol yang "diketik", termasuk `Shift`, `⌫`, dan `Enter`. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMjBzLTgtNS04LTExYTQuNSA0LjUgMCAwIDEgOC0yLjVBNC41IDQuNSAwIDAgMSAyMCA5YzAgNi04IDExLTggMTF6Ii8%2BPC9zdmc%2B" height="20" alt="heart"> | **Heartbeat Visual Effects** | Ikon hati + BPM di status bar berdenyut, BPM naik/turun mengikuti kata bertema (`kinds`), dan bisa *flatline* di ending. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTcgNHYxNk0xNyA0djE2TTMgOWg0TTMgMTVoNE0xNyA5aDRNMTcgMTVoNCIvPjwvc3ZnPg%3D%3D" height="20" alt="film"> | **Cinematic Ending Sequence** | Setelah lirik terakhir: terminal menampilkan error, warna memudar, detak jantung berhenti, layar fade, lalu CRT power off. Semua timing diatur lewat `ending`. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM2wxLjggNS4yTDE5IDEwbC01LjIgMS44TDEyIDE3bC0xLjgtNS4yTDUgMTBsNS4yLTEuOHoiLz48cGF0aCBkPSJNMTkgMTd2NE0xNyAxOWg0Ii8%2BPC9zdmc%2B" height="20" alt="spark"> | **Film Grain and Particle Effects** | Grain, scanline (moiré), vignette, flash, camera shake, dan partikel debu di canvas. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAzaDhsNSA1djEzSDZ6Ii8%2BPHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoN005IDE3aDUiLz48L3N2Zz4%3D" height="20" alt="file"> | **Local LRC and LRCLIB Lyrics Loading** | Prioritas ke `lyrics.lrc` lokal; jika tidak ada, lirik diambil dari LRCLIB. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNHYxME04IDEwbDQgNCA0LTRNNCAxN3YzaDE2di0zIi8%2BPC9zdmc%2B" height="20" alt="download"> | **Drag-and-Drop Audio Replacement** | Drop file audio (`mp3`, `m4a`, `wav`, `ogg`, `flac`, `aac`) ke halaman agar timeline dan beat detection mengikuti file tersebut. |
-| <img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA3aDEwTTE4IDdoMk00IDE3aDJNMTAgMTdoMTAiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjciIHI9IjIiLz48Y2lyY2xlIGN4PSI4IiBjeT0iMTciIHI9IjIiLz48L3N2Zz4%3D" height="20" alt="controls"> | **Keyboard-Based Playback Controls** | `Space`, `←`, `→`, `R`, `F` — lihat bagian [Controls](#controls). |
+| <img src="assets/readme/icon-glass.svg" width="34" height="34" alt="Glass"> | **Cinematic Liquid Glass Player Intro** | Kartu kaca dengan cover, badge status (`READY` / `PLAYING` / `PAUSED`), dan countdown intro 6 detik pemutaran aktif sebelum scene utama terbuka. |
+| <img src="assets/readme/icon-play.svg" width="34" height="34" alt="Play"> | **Interactive Audio Playback** | Play/pause lewat tombol atau `Space`. Countdown hanya berjalan saat audio benar-benar diputar, jadi pause tidak "memakan" intro. |
+| <img src="assets/readme/icon-wave.svg" width="34" height="34" alt="Waveform"> | **Dynamic Audio-Reactive Waveform** | 28 bar di player bergerak mengikuti frekuensi audio asli lewat Web Audio API. |
+| <img src="assets/readme/icon-code.svg" width="34" height="34" alt="Code"> | **Lyrics-to-Code Visualization** | Setiap baris lirik diubah menjadi sintaks bergaya JavaScript (method call, object, `if`, `const ... await`), lengkap dengan syntax color, nomor baris, minimap, tab file, dan status bar. |
+| <img src="assets/readme/icon-pen.svg" width="34" height="34" alt="Typing"> | **Realistic Typing Simulation** | Ritme ketikan tidak rata, ada jeda, dan sesekali typo yang dihapus dengan backspace (bisa dimatikan lewat `typos: false`). Popup autocomplete memakai kata-kata `decoys`. |
+| <img src="assets/readme/icon-keyboard.svg" width="34" height="34" alt="Keyboard"> | **Animated Keyboard Interaction** | Keyboard virtual di bawah editor menyala sesuai tombol yang "diketik", termasuk `Shift`, `⌫`, dan `Enter`. |
+| <img src="assets/readme/icon-heart.svg" width="34" height="34" alt="Heartbeat"> | **Heartbeat Visual Effects** | Ikon hati + BPM di status bar berdenyut, BPM naik/turun mengikuti kata bertema (`kinds`), dan bisa *flatline* di ending. |
+| <img src="assets/readme/icon-film.svg" width="34" height="34" alt="Film"> | **Cinematic Ending Sequence** | Setelah lirik terakhir: terminal menampilkan error, warna memudar, detak jantung berhenti, layar fade, lalu CRT power off. Semua timing diatur lewat `ending`. |
+| <img src="assets/readme/icon-spark.svg" width="34" height="34" alt="Particles"> | **Film Grain and Particle Effects** | Grain, scanline (moiré), vignette, flash, camera shake, dan partikel debu di canvas. |
+| <img src="assets/readme/icon-file.svg" width="34" height="34" alt="File"> | **Local LRC and LRCLIB Lyrics Loading** | Prioritas ke `lyrics.lrc` lokal; jika tidak ada, lirik diambil dari LRCLIB. |
+| <img src="assets/readme/icon-download.svg" width="34" height="34" alt="Drag and drop"> | **Drag-and-Drop Audio Replacement** | Drop file audio (`mp3`, `m4a`, `wav`, `ogg`, `flac`, `aac`) ke halaman agar timeline dan beat detection mengikuti file tersebut. |
+| <img src="assets/readme/icon-controls.svg" width="34" height="34" alt="Controls"> | **Keyboard-Based Playback Controls** | `Space`, `←`, `→`, `R`, `F` — lihat bagian [Controls](#controls). |
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## How It Works
+<a name="how-it-works"></a>
+<img src="assets/readme/h-how-it-works.svg" width="100%" alt="How It Works">
 
 Ada dua alur yang berjalan paralel setelah halaman dibuka: **player intro** (menunggu tombol play) dan **lyric engine** (mengambil dan memproses lirik di belakang layar).
 
@@ -131,9 +133,10 @@ flowchart TD
 8. Saat play ditekan, audio mulai dari posisi `start`. Setelah 6 detik pemutaran aktif, overlay menghilang dan lyric clock disinkronkan ke `start`.
 9. Canvas, animasi CSS, dan analisis audio membentuk pengalaman visualnya.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Getting Started
+<a name="getting-started"></a>
+<img src="assets/readme/h-getting-started.svg" width="100%" alt="Getting Started">
 
 **Yang dibutuhkan:**
 
@@ -145,13 +148,13 @@ Ini adalah proyek **static frontend**. Tidak ada `package.json` maupun konfigura
 
 **Entry point:** `songs/the-cure/index.html`
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Installation
+<a name="installation"></a>
+<img src="assets/readme/h-installation.svg" width="100%" alt="Installation">
 
-### Method A — Download ZIP
-
-<img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNHYxME04IDEwbDQgNCA0LTRNNCAxN3YzaDE2di0zIi8%2BPC9zdmc%2B" height="20" alt="Download">
+<a name="method-a"></a>
+<img src="assets/readme/h-method-a.svg" width="70%" alt="Method A — Download ZIP">
 
 
 1. Buka halaman repository GitHub proyek ini.
@@ -163,9 +166,8 @@ Ini adalah proyek **static frontend**. Tidak ada `package.json` maupun konfigura
 7. Klik kanan pada file, lalu pilih **Open with Live Server**.
 8. Tekan tombol play di browser dan nikmati pengalamannya.
 
-### Method B — Git Clone
-
-<img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAyaDEwdjExSDN6Ii8%2BPC9zdmc%2B" height="20" alt="Clone">
+<a name="method-b"></a>
+<img src="assets/readme/h-method-b.svg" width="70%" alt="Method B — Git Clone">
 
 
 <!-- TODO (owner): ganti YOUR_REPOSITORY_URL dan YOUR_REPOSITORY_FOLDER dengan nilai repository yang sebenarnya. -->
@@ -188,9 +190,8 @@ code .
 
 Lanjutkan dengan langkah 5–8 pada Method A.
 
-### Controls
-
-<img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPHBhdGggZD0iTTEwIDguNWw2IDMuNS02IDMuNXoiLz48L3N2Zz4%3D" height="20" alt="Play">
+<a name="controls"></a>
+<img src="assets/readme/h-controls.svg" width="70%" alt="Controls">
 
 
 Kontrol berikut didefinisikan di `lyric-code.js` dan `player-intro.js`:
@@ -208,11 +209,11 @@ Kontrol berikut didefinisikan di `lyric-code.js` dan `player-intro.js`:
 > [!NOTE]
 > `←`, `→`, dan `R` menggeser timeline lirik. Audio bawaan dari player intro tidak ikut digeser, kecuali sumber audio berasal dari file yang di-drop ke halaman.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Project Structure
+<a name="project-structure"></a>
+<img src="assets/readme/h-project-structure.svg" width="100%" alt="Project Structure">
 
-<img src="https://img.shields.io/badge/-%20-02050c?style=flat-square&logo=PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTZjOGZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAyaDEwdjExSDN6Ii8%2BPC9zdmc%2B" height="20" alt="Folder"> &nbsp;<sub>Struktur folder diverifikasi terhadap arsip proyek.</sub>
 
 ```text
 the-cure-lyrics-main/
@@ -243,9 +244,10 @@ the-cure-lyrics-main/
 | `songs/the-cure/index.html` | Entry point sekaligus tempat konfigurasi `window.SONG`. |
 | `README.md` | Dokumentasi proyek. |
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Song Configuration
+<a name="song-configuration"></a>
+<img src="assets/readme/h-song-configuration.svg" width="100%" alt="Song Configuration">
 
 Seluruh konfigurasi ada di `window.SONG` pada `songs/the-cure/index.html`. Ringkasan nilai yang dipakai saat ini:
 
@@ -317,9 +319,10 @@ Properti tambahan yang juga didukung engine: `offset` (geser seluruh waktu lirik
 > [!IMPORTANT]
 > Path asset di `cover` dan `audio` bersifat **relatif terhadap `songs/the-cure/index.html`**. Selama struktur folder tidak berubah, nilainya (`../../assets/...`, `../../music/...`) harus tetap konsisten.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Lyrics System
+<a name="lyrics-system"></a>
+<img src="assets/readme/h-lyrics-system.svg" width="100%" alt="Lyrics System">
 
 Lirik dibaca saat runtime dengan urutan prioritas berikut:
 
@@ -339,9 +342,10 @@ Format `lyrics.lrc` yang dibaca parser — satu baris per timestamp:
 
 Jika pengambilan lirik gagal (misalnya tidak ada koneksi internet atau LRCLIB tidak tersedia), engine mencoba ulang hingga 5 kali, lalu menampilkan pesan petunjuk di layar. Untuk pengalaman offline sepenuhnya, sediakan `lyrics.lrc` lokal. README ini sengaja tidak memuat lirik lagu.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Customization Guide
+<a name="customization-guide"></a>
+<img src="assets/readme/h-customization-guide.svg" width="100%" alt="Customization Guide">
 
 Semua perubahan di bawah dilakukan pada `window.SONG` di `songs/the-cure/index.html`.
 
@@ -389,9 +393,10 @@ typos: true,    // false = tanpa typo
 
 **Menambah lagu lain** — engine dirancang agar setiap lagu punya `index.html` sendiri yang mengatur `window.SONG` lalu memuat engine. Salin `songs/the-cure/` ke folder baru, sesuaikan konfigurasi dan path asset, lalu buka `index.html` yang baru lewat Live Server.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Requirements and Notes
+<a name="requirements-and-notes"></a>
+<img src="assets/readme/h-requirements-and-notes.svg" width="100%" alt="Requirements and Notes">
 
 - Jalankan di **browser modern**. Kompatibilitas lintas browser belum diuji secara menyeluruh.
 - **Google Fonts** (JetBrains Mono) dimuat dari internet. Tanpa koneksi, tampilan memakai fallback Consolas / Courier New.
@@ -402,9 +407,10 @@ typos: true,    // false = tanpa typo
 - Player intro punya penyesuaian untuk layar sempit (lebar ≤ 420px) dan pendek (tinggi ≤ 660px). Scene editor memakai satuan `vw`/`vh` dan tidak punya media query khusus, jadi tampilan terbaiknya ada di layar lebar.
 - Animasi dikurangi/dimatikan pada perangkat dengan preferensi **reduced motion**.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
-## Credits
+<a name="credits"></a>
+<img src="assets/readme/h-credits.svg" width="100%" alt="Credits">
 
 - **Lagu:** *The Cure* — Olivia Rodrigo.
 - **Lirik tersinkronisasi:** [LRCLIB](https://lrclib.net).
@@ -413,14 +419,10 @@ typos: true,    // false = tanpa typo
 
 Lagu, artwork cover, dan file audio adalah milik artist dan label masing-masing. Proyek ini tidak berafiliasi dengan mereka. Belum ada file `LICENSE` di repository ini.
 
----
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""></p>
 
 <div align="center">
 
-<sub>Dibuat dengan HTML, CSS, dan Vanilla JavaScript.</sub>
-
-<br>
-
-**THE CURE — A Cinematic Lyrics Experience**
+<img src="assets/readme/footer.svg" width="760" alt="THE CURE — A Cinematic Lyrics Experience">
 
 </div>
