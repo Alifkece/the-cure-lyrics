@@ -16,6 +16,10 @@ into a cinematic, code-inspired visual journey.
 </p>
 
 <p align="center">
+<a href="https://the-cure-lyrics.vercel.app/"><img src="assets/readme/btn-preview.svg" width="280" alt="Live Preview — the-cure-lyrics.vercel.app"></a>
+</p>
+
+<p align="center">
 <img src="assets/readme/badge-html.svg" height="36" alt="HTML5">
 <img src="assets/readme/badge-css.svg" height="36" alt="CSS3 Liquid Glass">
 <img src="assets/readme/badge-js.svg" height="36" alt="Vanilla JavaScript">
@@ -49,6 +53,7 @@ Pengalamannya dibuka dengan **Liquid Glass music player** (cover, waveform, prog
 | | |
 |---|---|
 | **Song** | The Cure — Olivia Rodrigo |
+| **Live preview** | [the-cure-lyrics.vercel.app](https://the-cure-lyrics.vercel.app/) |
 | **Entry point** | `index.html` |
 | **Stack** | HTML5 · CSS3 · Vanilla JavaScript |
 | **Build / install step** | Tidak ada (`package.json` tidak ada) |
