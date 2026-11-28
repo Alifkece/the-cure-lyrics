@@ -415,7 +415,7 @@ typos: true,    // false = tanpa typo
 - **Lagu:** *The Cure* — Olivia Rodrigo.
 - **Lirik tersinkronisasi:** [LRCLIB](https://lrclib.net).
 - **Typography:** [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) via Google Fonts.
-- **Code:** tertulis di ending sequence sebagai `Code By Aliftzy-Codes`.
+- **Code:** `By Aliftzy-Codes`.
 
 Lagu, artwork cover, dan file audio adalah milik artist dan label masing-masing. Proyek ini tidak berafiliasi dengan mereka. Belum ada file `LICENSE` di repository ini.
 
